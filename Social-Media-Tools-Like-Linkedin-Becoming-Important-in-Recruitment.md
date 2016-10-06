@@ -1,0 +1,16 @@
+![](http://computersweden.idg.se/polopoly_fs/1.665421.1473881365!imageUploader/2817235543.jpg)
+
+Hiring with social media tools has become a popular trend in corporate culture. This is especially true for professional network Linkedin wherein professional credentials can be accessed in a formal way by companies and firms providing staffing solutions. While there has been a lot of discussion around social media recruitment, it is essential to put forth the advantages of it, primarily from Linkedin perspective in a comprehensive manner.
+
+* Linkedin has a significantly high passive to active member ratio. It is one of the primary parameters to judge the effectiveness of a recruitment source. The active job seekers form a very small segment of the talent market. They are also easily available across various platforms as they put in effort towards finding a job. The major challenge is finding and reaching out to the passive candidates which form 80% of the talent market. These candidates can be effectively spotted on this platform.
+* Since this platform has a professional outlook, one can find effective information on it. Often other platforms like Facebook or Twitter are more inclined towards informal discussion and personal information. But Linkedin is a platform wherein professional information like expertise and academic background are structurally expressed and can be easily verified.
+* Linkedin has an ever increasing member base with various employees and candidates joining in the network from various industries and domains. Because it has a professional angle of representation of profiles, many people make it a point to open and update their profile in to this professional platform. This gives access to a large number of profiles at one go which can be then be shortlisted according to the need.
+* It is referral friendly in nature. Referrals are the most effective method of finding a talent as it is most useful in terms of volume and quality. Linkedin is not just restricted to job search. There is provision for mentorship, gaining insight and answers to queries and much more. Hence it is a valuable tool to get in touch with people within similar industry domains or functionalities.
+* The profile and details are easily accessed and comparable in a systematic manner. Resumes are often of different formats making them difficult to analyze within a limited time frame. Hence, with a standard format of Linkedin it is easy and helpful.
+
+With all the benefits, it is essential for the recruiters and [staffing solutions](http://www.globalhunt.in/contact-us.html) provider to keep certain pointers in mind with this approach.
+
+* Searching for profiles can be very tricky in Linkedin. Often when one looks for a position, it might appear to be matching but it requires a close analysis to understand the current standpoint of a person.
+* Before getting in to the talent search phase over this platform, the hiring manager needs to understand the requirements of the position and its professional expertise.
+
+The Inmail option is an effective way to get in touch with a candidate and it creates the first impression as well. Using it wisely is essential.
